@@ -475,6 +475,10 @@ part, not the previews.
 
 ## Run it on AWS
 
+![Launchpad on AWS as four layers: the VPC network, one EC2 node, k3s with the Launchpad controller, and a preview namespace per pull request; a GitHub webhook enters at the Internet Gateway and ends as a running preview](docs/aws-architecture-3d.png)
+
+![Launchpad on AWS in detail: VPC, public subnet, security group ports, Elastic IP and the EC2 node running k3s, with the services outside AWS that it uses](docs/aws-architecture.png)
+
 Requires Terraform, an AWS account and the AWS CLI configured.
 
 ```bash
